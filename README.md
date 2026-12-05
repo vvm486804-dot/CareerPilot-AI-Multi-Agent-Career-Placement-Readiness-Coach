@@ -1,2 +1,20 @@
-# CareerPilot-AI-Multi-Agent-Career-Placement-Readiness-Coach
-CareerPilot AI is a multi-agent AI-powered career guidance platform that helps students become placement-ready through personalized career recommendations, skill gap analysis, learning roadmaps, resume evaluation, interactive mock interviews, gamified coding practice, and verified internship and job opportunities.
+<div align="center">
+<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
+</div>
+
+# Run and deploy your AI Studio app
+
+This contains everything you need to run your app locally.
+
+View your app in AI Studio: https://ai.studio/apps/6ddee23c-636f-4b20-b3f1-d99ccd1c9273
+
+## Run Locally
+
+**Prerequisites:**  Node.js
+
+
+1. Install dependencies:
+   `npm install`
+2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+3. Run the app:
+   `npm run dev`

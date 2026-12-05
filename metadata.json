@@ -1,0 +1,11 @@
+{
+  "name": "Remix CareerPilot AI",
+  "description": "Intelligent multi-agent career guidance, skill gap analysis, personalized learning roadmap, resume analyzer, and mock interview platform for college students.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
